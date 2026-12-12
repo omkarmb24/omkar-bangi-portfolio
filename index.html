@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Product Designer</title>
+<meta name="description" content="Your short bio goes here.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="header">
+  <a class="logo" href="#top" aria-label="Home">YN</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#top" data-roll>Home</a></li><li><a href="#work" data-roll>Work</a></li>
+    <li><a href="#clients" data-roll>Clients</a></li><li><a href="#lab" data-roll>Lab</a></li>
+  </ul></nav>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="overlay"><span></span></button>
+</header>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Site navigation" inert>
+  <nav><ul>
+    <li><a href="#top" data-roll>Home</a></li><li><a href="#work" data-roll>Work</a></li>
+    <li><a href="#clients" data-roll>Clients</a></li><li><a href="#lab" data-roll>Lab</a></li>
+  </ul></nav>
+  <a class="overlay-mail" href="mailto:you@example.com" data-roll>you@example.com</a>
+</div>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <h1 class="hero-word" aria-label="Your Name">yourname<span class="sheen"></span></h1>
+    <div class="portrait">
+      <img class="p-base" src="images/portrait.png" alt="Portrait of Your Name">
+      <img class="p-xray" src="images/xray.png" alt="" aria-hidden="true">
+    </div>
+    <div class="hero-meta">
+      <span class="flip" data-alt="Born in Your Country">Based in Your City</span>
+      <span class="flip" data-alt="Full time coffee drinker">Product Designer</span>
+      <span class="flip" data-alt="Five years at Company">Ex-Company</span>
+    </div>
+    <div class="ticker" aria-hidden="true"><div class="track">
+      <span>Your Name ✳ Based in Your City ✳ Product Designer ✳ Ex-Company ✳ </span>
+      <span>Your Name ✳ Based in Your City ✳ Product Designer ✳ Ex-Company ✳ </span>
+    </div></div>
+    <div class="cue" id="cue" aria-hidden="true"><i></i></div>
+  </section>
+
+  <section class="intro"><p class="scrub" id="scrub">A product designer who builds, not just designs, and ships ideas people love.</p></section>
+
+  <section class="work" id="work">
+    <h2 class="outline">selected work</h2>
+    <ol class="stack" id="stack">
+      <li class="card"><div class="media" style="--g:linear-gradient(135deg,#7c5cff,#2f6bff)"><img src="images/work-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>Project One</h3><p>One-line summary of the project.</p><a class="pill" href="#">See project</a></div></li>
+      <li class="card"><div class="media" style="--g:linear-gradient(135deg,#ff6a3d,#ffd60a)"><img src="images/work-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>Project Two</h3><p>One-line summary of the project.</p><a class="pill" href="#">See project</a></div></li>
+      <li class="card"><div class="media" style="--g:linear-gradient(135deg,#00c2a8,#2f6bff)"><img src="images/work-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>Project Three</h3><p>One-line summary of the project.</p><a class="pill" href="#">See project</a></div></li>
+    </ol>
+  </section>
+
+  <section class="clients" id="clients">
+    <h2>Trusted by</h2>
+    <ul><li>Client</li><li>Client</li><li>Client</li><li>Client</li><li>Client</li></ul>
+  </section>
+
+  <section class="lab" id="lab">
+    <h2>Lab</h2>
+    <div class="lab-grid">
+      <a class="lab-card" href="#"><img src="images/lab-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Experiment One</span></a>
+      <a class="lab-card" href="#"><img src="images/lab-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Experiment Two</span></a>
+      <a class="lab-card" href="#"><img src="images/lab-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Experiment Three</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-cols">
+      <div><p>say hello</p><a href="mailto:you@example.com" data-roll>you@example.com</a></div>
+      <div><p>follow</p><a href="#" data-roll>@yourhandle</a></div>
+    </div>
+    <div class="f-word">yourname</div>
+    <div class="f-legal"><span>© 2026 Your Name</span><span>Your City</span></div>
+  </footer>
+</main>
+
+<a class="to-top" href="#top" aria-label="Back to top">↑</a>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
