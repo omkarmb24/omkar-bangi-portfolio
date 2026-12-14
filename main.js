@@ -4,7 +4,7 @@ const ME = {
     role: "Product Designer",
     email: "you@email.com",
     phone: "+91 00000 00000",
-    logo: "assets/logo.png",
+    logo: "omlogo.svg",
     socials: [
         ["LinkedIn", "in", "https://linkedin.com/in/yourname"],
         ["GitHub", "GH", "https://github.com/yourname"],
