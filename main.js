@@ -1,9 +1,9 @@
 /* ===== EDIT YOUR DETAILS HERE ===== */
 const ME = {
-    name: "YOUR NAME",
+    name: "Omkar Bangi",
     role: "Product Designer",
-    email: "you@email.com",
-    phone: "+91 00000 00000",
+    email: "omkaribg108@gmail.com",
+    phone: "+91 8867922357",
     logo: "omlogo.svg",
     socials: [
         ["LinkedIn", "in", "https://linkedin.com/in/yourname"],
